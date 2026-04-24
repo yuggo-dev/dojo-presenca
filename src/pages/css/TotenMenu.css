@@ -1,0 +1,88 @@
+/* ==================================================== */
+/* PAGE CENTER (variação da page) */
+/* ==================================================== */
+
+.page.page-center {
+    justify-content: center;
+    position: relative;
+
+    background: radial-gradient(
+        circle at top,
+        rgba(224,184,77,0.18),
+        transparent 55%
+    );
+}
+
+/* ==================================================== */
+/* ORNAMENTO ANIMADO */
+/* ==================================================== */
+
+.page.page-center::before {
+    content: "";
+    position: absolute;
+
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 500px;
+    height: 500px;
+
+    background: conic-gradient(
+        from 0deg,
+        transparent,
+        rgba(224,184,77,0.15),
+        transparent
+    );
+
+    animation: auraRotate 20s linear infinite;
+
+    opacity: 0.4;
+    z-index: 0;
+}
+
+/* animação */
+
+@keyframes auraRotate {
+    from {
+        transform: translateX(-50%) rotate(0deg);
+    }
+    to {
+        transform: translateX(-50%) rotate(360deg);
+    }
+}
+
+/* ==================================================== */
+/* CONTEÚDO ACIMA DO ORNAMENTO */
+/* ==================================================== */
+
+.page.page-center > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* ==================================================== */
+/* ELEMENTOS VISUAIS */
+/* ==================================================== */
+
+.icon-welcome {
+    font-size: 3.2em;
+    margin-bottom: 14px;
+
+    background: linear-gradient(
+        to bottom,
+        var(--gold),
+        var(--gold-dark)
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.institution {
+    font-size: 1.15em;
+    font-weight: 600;
+    color: #6a5500;
+
+    margin-bottom: 10px;
+}

@@ -1,0 +1,79 @@
+/* ==================================================== */
+/* REGISTRO DE VISITANTE */
+/* ==================================================== */
+
+.page-top {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 40px;
+    overflow: hidden;
+}
+
+/* Título e instrução */
+.page-top h1 {
+    margin-bottom: 16px;
+}
+
+.page-top .instruction {
+    margin-bottom: 32px;
+}
+
+/* ==================================================== */
+/* FORMULÁRIO */
+/* ==================================================== */
+
+.form-visitante {
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+}
+
+.form-group {
+    width: 100%;
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #6a5500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 1.05em;
+    border-radius: 13px;
+    border: 2px solid var(--gold-light);
+    background: #fffdf6;
+    outline: none;
+    transition: all .3s ease;
+}
+
+.form-group input:focus {
+    border-color: var(--gold);
+    background: #fffaf0;
+    box-shadow: 0 0 0 4px rgba(224, 184, 77, 0.22);
+}
+
+/* ==================================================== */
+/* BOTÕES */
+/* ==================================================== */
+
+.form-visitante .buttons-group {
+    margin-top: 32px;
+    width: 100%;
+    text-align: center;
+}
+
+.form-visitante .btn {
+    width: 100%;
+}

@@ -1,0 +1,267 @@
+/* ==================================================== */
+/* CONTAINER CENTRAL */
+/* ==================================================== */
+
+.ext-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 48px 40px;
+    text-align: center;
+
+    overflow: visible;
+    z-index: 1;
+}
+
+/* ==================================================== */
+/* AURA */
+/* ==================================================== */
+
+.ext-container::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: -220px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 700px;
+    height: 700px;
+
+    background: conic-gradient(
+        from 0deg,
+        transparent,
+        rgba(224,184,77,0.22),
+        rgba(255,230,150,0.25),
+        rgba(224,184,77,0.22),
+        transparent
+    );
+
+    border-radius: 50%;
+
+    animation: auraRotate 26s linear infinite;
+
+    opacity: 0.45;
+
+    filter: blur(60px);
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+/* garante conteúdo acima da aura */
+
+.ext-container > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* animação */
+
+@keyframes auraRotate {
+
+    from {
+        transform: translateX(-50%) rotate(0deg);
+    }
+
+    to {
+        transform: translateX(-50%) rotate(360deg);
+    }
+
+}
+
+/* ==================================================== */
+/* AUTOCOMPLETE */
+/* ==================================================== */
+
+.ext-autocomplete-wrapper {
+    width: 100%;
+    max-width: 380px;
+    position: relative;
+    z-index: 100;
+}
+
+.ext-autocomplete {
+    position: relative;
+}
+
+/* INPUT */
+
+.ext-input {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 1.05em;
+
+    border-radius: 13px;
+    border: 2px solid var(--gold);
+
+    background: #fff7e0;
+    color: #6a5500;
+
+    text-align: center;
+    outline: none;
+}
+
+/* ==================================================== */
+/* DROPDOWN LIST */
+/* ==================================================== */
+
+.ext-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    width: 100%;
+    z-index: 1000;
+
+    background: linear-gradient(
+        to bottom,
+        #fffef9,
+        #fff7e6
+    );
+
+    border: 2px solid var(--gold-light);
+    border-top: none;
+    border-radius: 0 0 18px 18px;
+
+    max-height: 240px;
+    overflow-y: auto;
+
+    box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.22),
+        inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+/* ==================================================== */
+/* ITEMS */
+/* ==================================================== */
+
+.ext-dropdown li {
+    padding: 16px 18px;
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    transition: background 0.2s ease;
+}
+
+.ext-dropdown li:not(:last-child) {
+    border-bottom: 1px solid rgba(224, 184, 77, 0.25);
+}
+
+.ext-dropdown li:hover,
+.ext-dropdown li:active {
+    background: linear-gradient(
+        to right,
+        #fff1c6,
+        #ffefb0
+    );
+}
+
+/* Nome */
+
+.ext-nome {
+    font-weight: 700;
+    font-size: 1.05em;
+    color: #5c4700;
+}
+
+/* Dojo */
+
+.ext-dojo {
+    font-size: 0.85em;
+    color: #8a7a3a;
+}
+
+/* Nenhum resultado */
+
+.ext-sem-resultado {
+    padding: 18px;
+    text-align: center;
+    color: #9a8a4a;
+    font-style: italic;
+    cursor: default;
+}
+
+/* ==================================================== */
+/* CAMPO DOJO */
+/* ==================================================== */
+
+.ext-dojo-field {
+    width: 100%;
+    max-width: 380px;
+    margin-top: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.ext-dojo-field label {
+    font-weight: 600;
+    color: #6a5500;
+}
+
+.ext-dojo-select {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 1.05em;
+
+    border-radius: 13px;
+    border: 2px solid var(--gold);
+
+    background: #fff7e0;
+    color: #6a5500;
+
+    outline: none;
+}
+
+/* ==================================================== */
+/* BOTÕES */
+/* ==================================================== */
+
+.ext-buttons {
+    width: 100%;
+    max-width: 380px;
+    margin-top: 36px;
+    text-align: center;
+
+    position: relative;
+    z-index: 1;
+}
+
+.ext-buttons .btn {
+    width: 100%;
+    padding: 20px;
+    font-size: 1.22em;
+    font-weight: 700;
+    margin: 14px 0;
+}
+
+/* ==================================================== */
+/* ÍCONE */
+/* ==================================================== */
+
+.ext-icon {
+    font-size: 4.2rem;
+    color: var(--gold);
+    margin-bottom: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    filter: drop-shadow(0 6px 12px rgba(224,184,77,0.35));
+}
